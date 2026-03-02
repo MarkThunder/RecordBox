@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+  <group android:scaleX="0.8"
+      android:scaleY="0.8"
+      android:translateX="9.72"
+      android:translateY="9.72">
+    <!-- 外框 -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M20,20 L88,20 L88,88 L20,88 Z"/>
+    <!-- 内框 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,28 L80,28 L80,80 L28,80 Z"/>
+    <!-- 记录条 -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M35,40 L73,40 L73,48 L35,48 Z"/>
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M35,55 L65,55 L65,63 L35,63 Z"/>
+    <path
+        android:fillColor="#9C27B0"
+        android:pathData="M35,70 L55,70 L55,78 L35,78 Z"/>
+  </group>
+</vector>
